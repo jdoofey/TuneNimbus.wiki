@@ -6,3 +6,7 @@
 
 ### API Documentation
 [API Documentation Link](https://github.com/jakezmat/API-Project#readme)
+
+### Feature List
+- Feature: Songs CRUD - Required 1st feature with Full CRUD
+- Feature: Playlists
