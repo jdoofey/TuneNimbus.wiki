@@ -15,6 +15,3 @@
 
 ### Hosting:
 ![imgur](https://img.shields.io/badge/Imgur-1BB76E?style=for-the-badge&logo=Imgur&logoColor=white)![heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=Heroku&logoColor=white)
-
-### Asset Design:
-![illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FFA900?style=for-the-badge&logo=AdobeIllustrator&logoColor=white)![photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=AdobePhotoshop&logoColor=white)
