@@ -13,7 +13,7 @@
 
 ### Redux State Shape
 ```
-Redux State Shape: store = {
+store = {
   session: {},
   songs: {
     allSongs: {
