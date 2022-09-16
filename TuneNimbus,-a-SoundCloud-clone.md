@@ -12,7 +12,8 @@
 - Feature: Playlists
 
 ### Redux State Shape
-`Redux State Shape: store = {
+```
+Redux State Shape: store = {
   session: {},
   songs: {
     allSongs: {
@@ -30,4 +31,5 @@
       Album: {},
     },
   },
-};`
+};
+```
