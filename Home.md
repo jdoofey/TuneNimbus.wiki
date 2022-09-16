@@ -1,4 +1,4 @@
-# TuneNimbus is a SoundCloud clone
+# TuneNimbus, a SoundCloud clone
 
 ## Database Schema
 [Database Schema Image](https://user-images.githubusercontent.com/106983091/190703636-1092c5ed-f977-4fe4-b8ad-2a981e4eac64.png)
