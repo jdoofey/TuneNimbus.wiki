@@ -9,10 +9,18 @@ Welcome to TuneNimbus(SoundCloud clone) Wiki!
 
 
 ### Feature List
-Feature: Songs CRUD - Required 1st feature with Full CRUD
+#### User Authentication
 - New users can create an account with a username, email address, and password. Upon submission of the signup form with invalid data, users will be informed about the validation(s) they failed to pass.
+- New users without an account can log in as demo users.
+- Existing users can log in to their accounts and check their uploaded songs.
+- Only logged-in users can access certain features, such as uploading songs and creating playlists.
+#### Audioplayer
+- Persisting audio is key on any music-playing platform. Any user can listen to songs that continue playing as the user explores the website.
+#### Songs
+- Songs are one of the most important aspects of a music-sharing platform. 
+- Logged-in users are able to upload, edit, and delete songs.
 Feature: Playlists
-
+Feature: Songs CRUD - Required 1st feature with Full CRUD
 ### Redux State Shape
 ```
 store = {
