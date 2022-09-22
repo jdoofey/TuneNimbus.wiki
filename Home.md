@@ -9,8 +9,8 @@ Welcome to TuneNimbus(SoundCloud clone) Wiki!
 
 
 ### Feature List
-- Feature: Songs CRUD - Required 1st feature with Full CRUD
-- Feature: Playlists
+# Feature: Songs CRUD - Required 1st feature with Full CRUD
+# Feature: Playlists
 
 ### Redux State Shape
 ```
