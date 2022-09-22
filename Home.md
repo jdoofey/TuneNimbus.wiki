@@ -9,8 +9,9 @@ Welcome to TuneNimbus(SoundCloud clone) Wiki!
 
 
 ### Feature List
-# Feature: Songs CRUD - Required 1st feature with Full CRUD
-# Feature: Playlists
+Feature: Songs CRUD - Required 1st feature with Full CRUD
+- New users can create an account with a username, email address, and password. Upon submission of the signup form with invalid data, users will be informed about the validation(s) they failed to pass.
+Feature: Playlists
 
 ### Redux State Shape
 ```
