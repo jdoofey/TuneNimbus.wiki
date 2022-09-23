@@ -19,6 +19,9 @@ Welcome to TuneNimbus(SoundCloud clone) Wiki!
 #### Songs
 - Songs are one of the most important aspects of a music-sharing platform. 
 - Logged-in users are able to upload, edit, and delete songs.
+- On the All Music page, users can view all the songs that exist throughout the site and listen to the songs on the audio-player.
+- On the Current Songs page, logged-in users can view all the songs that they have uploaded.
+- Logged-in users can click on song cards to view each song's details.
 Feature: Playlists
 Feature: Songs CRUD - Required 1st feature with Full CRUD
 ### Redux State Shape
