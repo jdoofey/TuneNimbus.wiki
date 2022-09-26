@@ -22,8 +22,10 @@ Welcome to TuneNimbus(SoundCloud clone) Wiki!
 - On the All Music page, users can view all the songs that exist throughout the site and listen to the songs on the audio-player.
 - On the Current Songs page, logged-in users can view all the songs that they have uploaded.
 - Logged-in users can click on song cards to view each song's details.
-Feature: Playlists
-Feature: Songs CRUD - Required 1st feature with Full CRUD
+#### Playlists
+- Users are able to create playlists to store an organization of songs.
+- Users are able to add songs to these playlists.
+- Users can delete playlists
 ### Redux State Shape
 ```
 store = {
